@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nitesh Store</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+header{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#222;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+}
+
+.products{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:30px;
+}
+
+.card{
+background:white;
+width:250px;
+padding:15px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.price{
+font-size:22px;
+font-weight:bold;
+color:green;
+margin:10px 0;
+}
+
+button{
+background:#28a745;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#218838;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Nitesh Store</h1>
+<p>Electronics & Accessories</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Contact</a>
+</nav>
+
+<section class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/250x200" alt="">
+<h3>Wireless Earbuds</h3>
+<div class="price">₹999</div>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/250x200" alt="">
+<h3>Bluetooth Headphones</h3>
+<div class="price">₹1499</div>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/250x200" alt="">
+<h3>Fast Charger</h3>
+<div class="price">₹499</div>
+<button>Buy Now</button>
+</div>
+
+</section>
+
+<footer>
+© 2026 Nitesh Store
+</footer>
+
+</body>
+</html>
